@@ -1,0 +1,126 @@
+/* Design Tokens — Ghế Cửa Sổ 18A · Chuyến Tàu Thống Nhất (SE2) */
+
+:root {
+  /* Typography */
+  --font-display: 'Be Vietnam Pro', system-ui, -apple-system, sans-serif;
+  --font-body: 'Be Vietnam Pro', system-ui, -apple-system, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+
+  /* Day Theme — Ban Ngày trên Toa Tàu Thống Nhất */
+  --bg-canvas: #e8dfcf;
+  --cabin-wall: #dfd2bc;
+  --cabin-frame: #5b402c;
+  --cabin-wood: #7b5336;
+  --cabin-wood-dark: #4f3320;
+
+  --surface-card: #faf5e8f2;
+  --surface-card-border: #d9cbb3;
+  --surface-paper: #fdf9ee;
+  --surface-pill: #efe6d4;
+  --surface-pill-active: #2c5e43;
+
+  --text-primary: #2b241e;
+  --text-secondary: #5f5346;
+  --text-on-accent: #faf5e8;
+
+  --accent-rail: #2c5e43;
+  --accent-brass: #a66e24;
+  --accent-lamp: #d99430;
+  --accent-stamp: #b4372e;
+
+  /* Train LED Information Bar */
+  --led-bg: #151917;
+  --led-border: #2c3530;
+  --led-text: #f5b942;
+  --led-accent: #4bd68a;
+  --led-muted: #8ea096;
+
+  /* Window & Glass */
+  --window-sky-top: #78a9c8;
+  --window-sky-bottom: #e9d9b7;
+  --window-glare: rgba(255, 252, 240, 0.22);
+
+  /* Elevation & Radii */
+  --shadow-soft: 0 8px 28px rgba(43, 36, 30, 0.12);
+  --shadow-ticket: 0 18px 42px rgba(43, 36, 30, 0.24);
+  --radius-card: 16px;
+  --radius-window: 20px;
+  --radius-pill: 999px;
+}
+
+[data-theme='night'] {
+  /* Night Theme — Chuyến Tàu Đêm với đèn đọc sách vàng ấm #E8A849 */
+  --bg-canvas: #0e141b;
+  --cabin-wall: #151e28;
+  --cabin-frame: #271b13;
+  --cabin-wood: #362419;
+  --cabin-wood-dark: #1d130d;
+
+  --surface-card: rgba(24, 32, 42, 0.92);
+  --surface-card-border: rgba(232, 168, 73, 0.22);
+  --surface-paper: #1c242e;
+  --surface-pill: rgba(34, 45, 58, 0.92);
+  --surface-pill-active: #e8a849;
+
+  --text-primary: #f2e9d8;
+  --text-secondary: #a8b5c4;
+  --text-on-accent: #14191f;
+
+  --accent-rail: #5da67e;
+  --accent-brass: #e8a849;
+  --accent-lamp: #e8a849;
+  --accent-stamp: #e06358;
+
+  --led-bg: #090d0b;
+  --led-border: #1e2823;
+  --led-text: #f6bd4f;
+  --led-accent: #5ee39a;
+  --led-muted: #788b81;
+
+  --window-sky-top: #09111d;
+  --window-sky-bottom: #1a273b;
+  --window-glare: rgba(232, 168, 73, 0.12);
+
+  --shadow-soft: 0 12px 34px rgba(4, 8, 14, 0.5);
+  --shadow-ticket: 0 22px 48px rgba(0, 0, 0, 0.6);
+}
+
+/* Tailwind CSS v4 semantic utility mapping */
+@theme inline {
+  --font-display: var(--font-display);
+  --font-body: var(--font-body);
+  --font-mono: var(--font-mono);
+
+  --color-canvas: var(--bg-canvas);
+  --color-cabin-wall: var(--cabin-wall);
+  --color-cabin-frame: var(--cabin-frame);
+  --color-cabin-wood: var(--cabin-wood);
+  --color-cabin-wood-dark: var(--cabin-wood-dark);
+
+  --color-card: var(--surface-card);
+  --color-card-border: var(--surface-card-border);
+  --color-paper: var(--surface-paper);
+  --color-pill: var(--surface-pill);
+  --color-pill-active: var(--surface-pill-active);
+
+  --color-ink: var(--text-primary);
+  --color-ink-muted: var(--text-secondary);
+  --color-on-accent: var(--text-on-accent);
+
+  --color-rail: var(--accent-rail);
+  --color-brass: var(--accent-brass);
+  --color-lamp: var(--accent-lamp);
+  --color-stamp: var(--accent-stamp);
+
+  --color-led-bg: var(--led-bg);
+  --color-led-border: var(--led-border);
+  --color-led-text: var(--led-text);
+  --color-led-accent: var(--led-accent);
+  --color-led-muted: var(--led-muted);
+
+  --radius-card: var(--radius-card);
+  --radius-window: var(--radius-window);
+  --radius-pill: var(--radius-pill);
+  --shadow-soft: var(--shadow-soft);
+  --shadow-ticket: var(--shadow-ticket);
+}

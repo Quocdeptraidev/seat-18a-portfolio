@@ -1,0 +1,19 @@
+echo "[pre-push 1/3] Checking code formatting (Prettier)..."
+npm run format:check || {
+  echo "FAILED [Format]: Code formatting violations found. Run 'npm run format' to fix, then retry push."
+  exit 1
+}
+
+echo "[pre-push 2/3] Running ESLint across the entire project..."
+npm run lint || {
+  echo "FAILED [Lint]: ESLint violations found. Fix all errors/warnings above before pushing."
+  exit 1
+}
+
+echo "[pre-push 3/3] Running TypeScript check & full production build..."
+npm run build || {
+  echo "FAILED [Build]: TypeScript or Vite build failed. Fix all errors above before pushing."
+  exit 1
+}
+
+echo "PASSED [pre-push]: Format, lint, and full build succeeded."

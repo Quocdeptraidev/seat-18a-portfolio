@@ -1,0 +1,9 @@
+dist
+node_modules
+package-lock.json
+.husky
+docs/local
+public/fonts
+public/stations
+public/audio
+public/cv

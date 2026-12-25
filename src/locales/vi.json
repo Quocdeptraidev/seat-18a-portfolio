@@ -1,0 +1,32 @@
+{
+  "app": {
+    "title": "Ghế Cửa Sổ 18A · Chuyến Tàu Thống Nhất",
+    "subtitle": "Hành trình SE2 · Sài Gòn → Hà Nội · 1.726 km",
+    "authorName": "Nguyễn Viết Quốc",
+    "authorRole": "Frontend Engineer · Full-stack với NestJS",
+    "phaseBadge": "Pha 1 · Nền tảng & Quality Gates sẵn sàng",
+    "phaseDescription": "Khung kiến trúc Feature-Based, Design Tokens Ngày/Đêm, Zero-FOUC theme script, font self-hosted và bộ tài nguyên thật đã được thiết lập chuẩn chỉnh."
+  },
+  "controls": {
+    "quickCv": "Xem CV nhanh",
+    "downloadCv": "Tải CV PDF",
+    "switchToNight": "Bật chế độ Chuyến Tàu Đêm",
+    "switchToDay": "Chuyển sang Ban Ngày",
+    "dayModeLabel": "Ban Ngày",
+    "nightModeLabel": "Tàu Đêm",
+    "switchLanguage": "Chuyển ngôn ngữ sang tiếng Anh",
+    "audioOn": "Bật loa nhà ga",
+    "audioOff": "Tắt âm thanh"
+  },
+  "led": {
+    "trainCode": "SE2",
+    "seatLabel": "GHẾ 18A",
+    "departureStation": "GA SÀI GÒN",
+    "coordinates": "10.782500°B, 106.676600°Đ",
+    "speedUnit": "KM/H",
+    "distanceProgress": "0000 / 1726 KM"
+  },
+  "status": {
+    "ready": "Đoàn tàu sẵn sàng khởi hành — Chờ Pha 2 (Dữ liệu & Động cơ vật lý)"
+  }
+}

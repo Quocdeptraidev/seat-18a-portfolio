@@ -1,0 +1,32 @@
+{
+  "app": {
+    "title": "Window Seat 18A · Reunification Express",
+    "subtitle": "Train SE2 · Saigon → Hanoi · 1,726 km",
+    "authorName": "Nguyen Viet Quoc",
+    "authorRole": "Frontend Engineer · Full-stack with NestJS",
+    "phaseBadge": "Phase 1 · Foundation & Quality Gates Ready",
+    "phaseDescription": "Feature-Based Architecture, Day/Night Design Tokens, Zero-FOUC theme script, self-hosted fonts, and real portfolio assets are wired up and verified."
+  },
+  "controls": {
+    "quickCv": "Quick CV",
+    "downloadCv": "Download PDF CV",
+    "switchToNight": "Switch to Night Train mode",
+    "switchToDay": "Switch to Day mode",
+    "dayModeLabel": "Daylight",
+    "nightModeLabel": "Night Train",
+    "switchLanguage": "Switch language to Vietnamese",
+    "audioOn": "Enable station audio",
+    "audioOff": "Mute audio"
+  },
+  "led": {
+    "trainCode": "SE2",
+    "seatLabel": "SEAT 18A",
+    "departureStation": "SAIGON STATION",
+    "coordinates": "10.782500°N, 106.676600°E",
+    "speedUnit": "KM/H",
+    "distanceProgress": "0000 / 1726 KM"
+  },
+  "status": {
+    "ready": "Train ready for departure — Pending Phase 2 (Portfolio Data & Physics Engine)"
+  }
+}
